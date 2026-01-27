@@ -1,11 +1,12 @@
 ## Hi there, I am Matt Olins👋
 
-I am junior electrical and computer engineer and mechanical engineer at Lafayette College. 
-My primary focus is embedded systems, hardware development, and software engineering. 
+I am junior electrical and computer engineer and mechanical engineer at Lafayette College. My primary focus is embedded systems, hardware development, and software engineering. 
+
 I'm currently working on a few independent projects which I will be posting to github shortly!
+
 Feel free to check out my personal website to get to know more about me!
 
-matt-olins.vercel.app
+**matt-olins.vercel.app**
 
 <!--
 **MattOlins/MattOlins** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
