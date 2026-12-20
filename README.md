@@ -1,6 +1,6 @@
 ## Hi there, I am Matt Olins👋
 
-I am junior electrical and computer engineer and mechanical engineer at Lafayette College. My primary focus is embedded systems, hardware development, and software engineering. 
+I am senior electrical and computer engineer and mechanical engineer at Lafayette College. My primary focus is embedded systems, hardware development, and robotics. 
 
 I'm currently working on a few independent projects which I will be posting to github shortly!
 
